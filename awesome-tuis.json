@@ -1,0 +1,3137 @@
+{
+  "revision": "3135b32c65c702fd74e4528bbdd03ccb67ac6d44",
+  "groups": [
+    {
+      "name": "AI Agents",
+      "projects": [
+        {
+          "name": "AgenC Core",
+          "url": "https://github.com/tetsuo-ai/agenc-core"
+        },
+        {
+          "name": "agent-deck",
+          "url": "https://github.com/asheshgoplani/agent-deck"
+        },
+        {
+          "name": "amux",
+          "url": "https://github.com/andyrewlee/amux"
+        },
+        {
+          "name": "Brief",
+          "url": "https://github.com/WilliamAGH/brief"
+        },
+        {
+          "name": "Claude Code Bridge",
+          "url": "https://github.com/SeemSeam/claude_codex_bridge"
+        },
+        {
+          "name": "Claude Code Usage Monitor",
+          "url": "https://github.com/Maciek-roboblog/Claude-Code-Usage-Monitor"
+        },
+        {
+          "name": "clausona",
+          "url": "https://github.com/larcane97/clausona"
+        },
+        {
+          "name": "codex",
+          "url": "https://github.com/openai/codex"
+        },
+        {
+          "name": "crush",
+          "url": "https://github.com/charmbracelet/crush"
+        },
+        {
+          "name": "elia",
+          "url": "https://github.com/darrenburns/elia"
+        },
+        {
+          "name": "fast-resume",
+          "url": "https://github.com/angristan/fast-resume"
+        },
+        {
+          "name": "hcom",
+          "url": "https://github.com/aannoo/hcom"
+        },
+        {
+          "name": "Keen Code",
+          "url": "https://github.com/mochow13/keen-code"
+        },
+        {
+          "name": "lilbee",
+          "url": "https://github.com/tobocop2/lilbee"
+        },
+        {
+          "name": "llm-cost-dashboard",
+          "url": "https://github.com/Mattbusel/llm-cost-dashboard"
+        },
+        {
+          "name": "models",
+          "url": "https://github.com/reyamira/models"
+        },
+        {
+          "name": "Neuron",
+          "url": "https://github.com/RAHUL-DevelopeRR/neuron-v2"
+        },
+        {
+          "name": "opencode",
+          "url": "https://github.com/anomalyco/opencode"
+        },
+        {
+          "name": "qmax-code",
+          "url": "https://github.com/Quality-Max/qmax-code"
+        },
+        {
+          "name": "Quorum",
+          "url": "https://github.com/Detrol/quorum-cli"
+        },
+        {
+          "name": "SpurCode",
+          "url": "https://github.com/getspur/SpurCode"
+        },
+        {
+          "name": "SynapsCLI",
+          "url": "https://github.com/HaseebKhalid1507/SynapsCLI"
+        },
+        {
+          "name": "tenere",
+          "url": "https://github.com/pythops/tenere"
+        },
+        {
+          "name": "Toad",
+          "url": "https://github.com/batrachianai/toad"
+        },
+        {
+          "name": "VT Code",
+          "url": "https://github.com/vinhnx/vtcode"
+        }
+      ]
+    },
+    {
+      "name": "Dashboards",
+      "projects": [
+        {
+          "name": "AdGuardian-Term",
+          "url": "https://github.com/lissy93/AdGuardian-Term"
+        },
+        {
+          "name": "ADSB-TUI",
+          "url": "https://github.com/WPTK/ADSB-TUI"
+        },
+        {
+          "name": "apachetop",
+          "url": "https://github.com/tessus/apachetop"
+        },
+        {
+          "name": "atop",
+          "url": "https://github.com/Atoptool/atop/"
+        },
+        {
+          "name": "Backlog.md",
+          "url": "https://github.com/MrLesk/Backlog.md"
+        },
+        {
+          "name": "bandwhich",
+          "url": "https://github.com/imsnif/bandwhich"
+        },
+        {
+          "name": "bashtop",
+          "url": "https://github.com/aristocratos/bashtop"
+        },
+        {
+          "name": "below",
+          "url": "https://github.com/facebookincubator/below"
+        },
+        {
+          "name": "binsider",
+          "url": "https://github.com/orhun/binsider"
+        },
+        {
+          "name": "bmon",
+          "url": "https://github.com/Jafaral/bmon"
+        },
+        {
+          "name": "bottom",
+          "url": "https://github.com/ClementTsang/bottom"
+        },
+        {
+          "name": "bpytop",
+          "url": "https://github.com/aristocratos/bpytop"
+        },
+        {
+          "name": "btop++",
+          "url": "https://github.com/aristocratos/btop"
+        },
+        {
+          "name": "bullmq-dash",
+          "url": "https://github.com/quanghuynt14/bullmq-dash"
+        },
+        {
+          "name": "cgdb",
+          "url": "https://github.com/cgdb/cgdb"
+        },
+        {
+          "name": "chdig",
+          "url": "https://github.com/azat/chdig"
+        },
+        {
+          "name": "cheatshh",
+          "url": "https://github.com/AnirudhG07/cheatshh"
+        },
+        {
+          "name": "claws",
+          "url": "https://github.com/clawscli/claws"
+        },
+        {
+          "name": "CoreFreq",
+          "url": "https://github.com/cyring/CoreFreq"
+        },
+        {
+          "name": "cronstable",
+          "url": "https://github.com/ptweezy/cronstable"
+        },
+        {
+          "name": "csysdig",
+          "url": "https://github.com/draios/sysdig"
+        },
+        {
+          "name": "damon",
+          "url": "https://github.com/hashicorp/damon"
+        },
+        {
+          "name": "dashbrew",
+          "url": "https://github.com/rasjonell/dashbrew"
+        },
+        {
+          "name": "dolphie",
+          "url": "https://github.com/charles-001/dolphie"
+        },
+        {
+          "name": "dynamite",
+          "url": "https://github.com/wolfwfr/dynamite"
+        },
+        {
+          "name": "flowrs",
+          "url": "https://github.com/jvanbuel/flowrs"
+        },
+        {
+          "name": "framework-tool-tui",
+          "url": "https://github.com/grouzen/framework-tool-tui"
+        },
+        {
+          "name": "fubar",
+          "url": "https://github.com/irishmaestro/fubar"
+        },
+        {
+          "name": "gh-dash",
+          "url": "https://github.com/dlvhdr/gh-dash"
+        },
+        {
+          "name": "Glances",
+          "url": "https://github.com/nicolargo/glances"
+        },
+        {
+          "name": "Gloomberb",
+          "url": "https://github.com/gloom-sh/gloomberb"
+        },
+        {
+          "name": "Goaccess",
+          "url": "https://github.com/allinurl/goaccess"
+        },
+        {
+          "name": "gobang",
+          "url": "https://github.com/TaKO8Ki/gobang"
+        },
+        {
+          "name": "gonzo",
+          "url": "https://github.com/control-theory/gonzo"
+        },
+        {
+          "name": "gotop",
+          "url": "https://github.com/xxxserxxx/gotop"
+        },
+        {
+          "name": "gping",
+          "url": "https://github.com/orf/gping"
+        },
+        {
+          "name": "Grafterm",
+          "url": "https://github.com/slok/grafterm"
+        },
+        {
+          "name": "htop",
+          "url": "https://github.com/htop-dev/htop"
+        },
+        {
+          "name": "htui",
+          "url": "https://github.com/PierreKieffer/htui"
+        },
+        {
+          "name": "hwatch",
+          "url": "https://github.com/blacknon/hwatch"
+        },
+        {
+          "name": "hwinfo-tui",
+          "url": "https://github.com/JuanjoFuchs/hwinfo-tui"
+        },
+        {
+          "name": "ID-Spoofer",
+          "url": "https://github.com/NubleX/ID-Spoofer"
+        },
+        {
+          "name": "kaskade",
+          "url": "https://github.com/sauljabin/kaskade"
+        },
+        {
+          "name": "kmon",
+          "url": "https://github.com/orhun/kmon"
+        },
+        {
+          "name": "Kyanos",
+          "url": "https://github.com/hengyoush/kyanos"
+        },
+        {
+          "name": "lazyslurm",
+          "url": "https://github.com/hill/lazyslurm"
+        },
+        {
+          "name": "ls-horizons",
+          "url": "https://github.com/litescript/ls-horizons"
+        },
+        {
+          "name": "macmon",
+          "url": "https://github.com/vladkens/macmon"
+        },
+        {
+          "name": "metropolis",
+          "url": "https://github.com/5c0/metropolis"
+        },
+        {
+          "name": "nerdlog",
+          "url": "https://github.com/dimonomid/nerdlog"
+        },
+        {
+          "name": "nethogs",
+          "url": "https://github.com/raboof/nethogs"
+        },
+        {
+          "name": "netscanner",
+          "url": "https://github.com/Chleba/netscanner"
+        },
+        {
+          "name": "nvtop",
+          "url": "https://github.com/Syllo/nvtop"
+        },
+        {
+          "name": "oryx",
+          "url": "https://github.com/pythops/oryx"
+        },
+        {
+          "name": "otel-tui",
+          "url": "https://github.com/ymtdzzz/otel-tui"
+        },
+        {
+          "name": "process-compose",
+          "url": "https://github.com/F1bonacc1/process-compose"
+        },
+        {
+          "name": "prt",
+          "url": "https://github.com/rekurt/prt"
+        },
+        {
+          "name": "psmux",
+          "url": "https://github.com/psmux/psmux"
+        },
+        {
+          "name": "psnet",
+          "url": "https://github.com/psmux/psnet"
+        },
+        {
+          "name": "pstop",
+          "url": "https://github.com/psmux/pstop"
+        },
+        {
+          "name": "Puffin",
+          "url": "https://github.com/siddhantac/puffin"
+        },
+        {
+          "name": "Raijin",
+          "url": "https://github.com/MasonStooksbury/Raijin"
+        },
+        {
+          "name": "RunWisp",
+          "url": "https://github.com/runwisp/runwisp"
+        },
+        {
+          "name": "rustnet",
+          "url": "https://github.com/domcyrus/rustnet"
+        },
+        {
+          "name": "s-tui",
+          "url": "https://github.com/amanusk/s-tui"
+        },
+        {
+          "name": "sacha",
+          "url": "https://github.com/Sachamama/sacha"
+        },
+        {
+          "name": "ServerHub",
+          "url": "https://github.com/nickprotop/ServerHub"
+        },
+        {
+          "name": "Servonaut",
+          "url": "https://github.com/zb-ss/servonaut"
+        },
+        {
+          "name": "sockttop",
+          "url": "https://github.com/jasonwitty/socktop"
+        },
+        {
+          "name": "sysz",
+          "url": "https://github.com/joehillen/sysz"
+        },
+        {
+          "name": "talos linux",
+          "url": "https://github.com/siderolabs/talos"
+        },
+        {
+          "name": "tdash",
+          "url": "https://github.com/jessfraz/tdash"
+        },
+        {
+          "name": "tegratop",
+          "url": "https://github.com/pythops/tegratop"
+        },
+        {
+          "name": "TermUI",
+          "url": "https://github.com/gizak/termui"
+        },
+        {
+          "name": "ticker",
+          "url": "https://github.com/achannarasappa/ticker"
+        },
+        {
+          "name": "tmd-top",
+          "url": "https://github.com/CDWEN0526/tmd-top"
+        },
+        {
+          "name": "topic",
+          "url": "https://github.com/yurirocha15/topic"
+        },
+        {
+          "name": "toptop",
+          "url": "https://github.com/ur-grue/toptop"
+        },
+        {
+          "name": "trek",
+          "url": "https://github.com/franckverrot/trek"
+        },
+        {
+          "name": "trippy",
+          "url": "https://github.com/fujiapple852/trippy"
+        },
+        {
+          "name": "ttl",
+          "url": "https://github.com/lance0/ttl"
+        },
+        {
+          "name": "ttop",
+          "url": "https://github.com/inv2004/ttop"
+        },
+        {
+          "name": "tufw",
+          "url": "https://github.com/peltho/tufw"
+        },
+        {
+          "name": "tuicamp",
+          "url": "https://github.com/AbeEstrada/tuicamp"
+        },
+        {
+          "name": "unifly",
+          "url": "https://github.com/hyperb1iss/unifly"
+        },
+        {
+          "name": "updo",
+          "url": "https://github.com/Owloops/updo"
+        },
+        {
+          "name": "wander",
+          "url": "https://github.com/robinovitch61/wander"
+        },
+        {
+          "name": "WTF",
+          "url": "https://github.com/wtfutil/wtf"
+        },
+        {
+          "name": "Yozefu",
+          "url": "https://github.com/MAIF/yozefu"
+        },
+        {
+          "name": "zenith",
+          "url": "https://github.com/bvaisvil/zenith"
+        }
+      ]
+    },
+    {
+      "name": "Development",
+      "projects": [
+        {
+          "name": "act3",
+          "url": "https://github.com/dhth/act3"
+        },
+        {
+          "name": "amtui",
+          "url": "https://github.com/pehlicd/amtui/"
+        },
+        {
+          "name": "ATAC",
+          "url": "https://github.com/Julien-cpsn/ATAC"
+        },
+        {
+          "name": "austin-tui",
+          "url": "https://github.com/P403n1x87/austin-tui"
+        },
+        {
+          "name": "blinkenlights",
+          "url": "https://github.com/jart/blink"
+        },
+        {
+          "name": "brows",
+          "url": "https://github.com/rubysolo/brows"
+        },
+        {
+          "name": "burf",
+          "url": "https://github.com/razeghi71/burf"
+        },
+        {
+          "name": "cargo-seek",
+          "url": "https://github.com/tareqimbasher/cargo-seek"
+        },
+        {
+          "name": "catalyst",
+          "url": "https://github.com/PraveenGongada/catalyst"
+        },
+        {
+          "name": "chiko",
+          "url": "https://github.com/felangga/chiko"
+        },
+        {
+          "name": "Close Mongo Ops Manager",
+          "url": "https://github.com/closeio/close-mongo-ops-manager"
+        },
+        {
+          "name": "Cloudeval",
+          "url": "https://github.com/ganakailabs/cloudeval-cli"
+        },
+        {
+          "name": "cnTUI",
+          "url": "https://github.com/fipso/cntui"
+        },
+        {
+          "name": "csope",
+          "url": "https://github.com/agvxov/csope"
+        },
+        {
+          "name": "dbee",
+          "url": "https://github.com/murat-cileli/dbee"
+        },
+        {
+          "name": "dblab",
+          "url": "https://github.com/danvergara/dblab"
+        },
+        {
+          "name": "dbterm",
+          "url": "https://github.com/shreyam1008/dbterm"
+        },
+        {
+          "name": "ddqa",
+          "url": "https://github.com/DataDog/ddqa"
+        },
+        {
+          "name": "ddv",
+          "url": "https://github.com/lusingander/ddv"
+        },
+        {
+          "name": "delta",
+          "url": "https://github.com/dandavison/delta"
+        },
+        {
+          "name": "deputui",
+          "url": "https://github.com/twiddler/deputui"
+        },
+        {
+          "name": "DevProjex",
+          "url": "https://github.com/Avazbek22/DevProjex"
+        },
+        {
+          "name": "differ",
+          "url": "https://github.com/JanSmrcka/differ"
+        },
+        {
+          "name": "ec",
+          "url": "https://github.com/chojs23/ec"
+        },
+        {
+          "name": "euporie",
+          "url": "https://github.com/joouha/euporie"
+        },
+        {
+          "name": "every-other-token",
+          "url": "https://github.com/Mattbusel/Every-Other-Token"
+        },
+        {
+          "name": "Feluda",
+          "url": "https://github.com/anistark/feluda"
+        },
+        {
+          "name": "Froggit",
+          "url": "https://github.com/thewizardshell/froggit"
+        },
+        {
+          "name": "fx",
+          "url": "https://github.com/antonmedv/fx"
+        },
+        {
+          "name": "ggc",
+          "url": "https://github.com/bmf-san/ggc"
+        },
+        {
+          "name": "gh-enhance",
+          "url": "https://github.com/dlvhdr/gh-enhance"
+        },
+        {
+          "name": "git-crecord",
+          "url": "https://github.com/andrewshadura/git-crecord"
+        },
+        {
+          "name": "git-scope",
+          "url": "https://github.com/Bharath-code/git-scope"
+        },
+        {
+          "name": "git-tailor",
+          "url": "https://github.com/jordfras/git-tailor"
+        },
+        {
+          "name": "gitui",
+          "url": "https://github.com/gitui-org/gitui"
+        },
+        {
+          "name": "gitv",
+          "url": "https://github.com/jayanaxhf/gitv"
+        },
+        {
+          "name": "gitwig",
+          "url": "https://github.com/tareqmy/gitwig"
+        },
+        {
+          "name": "grv",
+          "url": "https://github.com/rgburke/grv"
+        },
+        {
+          "name": "harlequin",
+          "url": "https://github.com/tconbeer/harlequin"
+        },
+        {
+          "name": "heretek",
+          "url": "https://github.com/wcampbell0x2a/heretek"
+        },
+        {
+          "name": "jqp",
+          "url": "https://github.com/noahgorstein/jqp"
+        },
+        {
+          "name": "lazygit",
+          "url": "https://github.com/jesseduffield/lazygit"
+        },
+        {
+          "name": "lazyjournal",
+          "url": "https://github.com/Lifailon/lazyjournal"
+        },
+        {
+          "name": "lazymake",
+          "url": "https://github.com/rshelekhov/lazymake"
+        },
+        {
+          "name": "lazysql",
+          "url": "https://github.com/jorgerojas26/lazysql"
+        },
+        {
+          "name": "lean-tui",
+          "url": "https://codeberg.org/wvhulle/lean-tui"
+        },
+        {
+          "name": "LogLens",
+          "url": "https://github.com/Caelrith/loglens-core"
+        },
+        {
+          "name": "logradar",
+          "url": "https://github.com/nanook72/logradar"
+        },
+        {
+          "name": "logshark",
+          "url": "https://github.com/ugosan/logshark"
+        },
+        {
+          "name": "mitmproxy",
+          "url": "https://www.mitmproxy.org"
+        },
+        {
+          "name": "nap",
+          "url": "https://github.com/maaslalani/nap"
+        },
+        {
+          "name": "nodebro",
+          "url": "https://github.com/jonaburg/nodebro"
+        },
+        {
+          "name": "opcilloscope",
+          "url": "https://github.com/SquareWaveSystems/opcilloscope"
+        },
+        {
+          "name": "pho",
+          "url": "https://github.com/utkarsh261/pho"
+        },
+        {
+          "name": "play",
+          "url": "https://github.com/paololazzari/play"
+        },
+        {
+          "name": "postbear",
+          "url": "https://github.com/carban/postbear"
+        },
+        {
+          "name": "posting",
+          "url": "https://github.com/darrenburns/posting"
+        },
+        {
+          "name": "pproftui",
+          "url": "https://github.com/Oloruntobi1/pproftui"
+        },
+        {
+          "name": "proxelar",
+          "url": "https://github.com/emanuele-em/proxelar"
+        },
+        {
+          "name": "proxymock",
+          "url": "https://proxymock.io"
+        },
+        {
+          "name": "prs",
+          "url": "https://github.com/dhth/prs"
+        },
+        {
+          "name": "pudb",
+          "url": "https://github.com/inducer/pudb"
+        },
+        {
+          "name": "pyautogit",
+          "url": "https://github.com/jwlodek/pyautogit"
+        },
+        {
+          "name": "qo",
+          "url": "https://github.com/kiki-ki/go-qo"
+        },
+        {
+          "name": "qrypad",
+          "url": "https://github.com/wheelibin/qrypad"
+        },
+        {
+          "name": "rainfrog",
+          "url": "https://github.com/achristmascarl/rainfrog"
+        },
+        {
+          "name": "raygun",
+          "url": "https://github.com/yetidevworks/raygun"
+        },
+        {
+          "name": "regex-tui",
+          "url": "https://github.com/vitor-mariano/regex-tui"
+        },
+        {
+          "name": "resterm",
+          "url": "https://github.com/unkn0wn-root/resterm"
+        },
+        {
+          "name": "runme",
+          "url": "https://github.com/runmedev/runme"
+        },
+        {
+          "name": "sabiql",
+          "url": "https://github.com/riii111/sabiql"
+        },
+        {
+          "name": "scope",
+          "url": "https://github.com/matheuswhite/scope-rs"
+        },
+        {
+          "name": "serie",
+          "url": "https://github.com/lusingander/serie"
+        },
+        {
+          "name": "sls-dev-tools",
+          "url": "https://github.com/aleios-cloud/sls-dev-tools"
+        },
+        {
+          "name": "snips.sh",
+          "url": "https://github.com/robherley/snips.sh"
+        },
+        {
+          "name": "sot",
+          "url": "https://github.com/anistark/sot"
+        },
+        {
+          "name": "sq",
+          "url": "https://github.com/sheenazien8/sq"
+        },
+        {
+          "name": "sqlit",
+          "url": "https://github.com/Maxteabag/sqlit"
+        },
+        {
+          "name": "sshs",
+          "url": "https://github.com/quantumsheep/sshs"
+        },
+        {
+          "name": "stu",
+          "url": "https://github.com/lusingander/stu"
+        },
+        {
+          "name": "termdbms",
+          "url": "https://github.com/mathaou/termdbms"
+        },
+        {
+          "name": "terraform-tui",
+          "url": "https://github.com/idoavrah/terraform-tui"
+        },
+        {
+          "name": "therapist",
+          "url": "https://github.com/M-Komorek/therapist"
+        },
+        {
+          "name": "tig",
+          "url": "https://github.com/jonas/tig"
+        },
+        {
+          "name": "tokui",
+          "url": "https://github.com/zdyxry/tokui"
+        },
+        {
+          "name": "toolui",
+          "url": "https://github.com/jinek/ToolUI"
+        },
+        {
+          "name": "turbostream",
+          "url": "https://github.com/turboline-ai/turbostream"
+        },
+        {
+          "name": "Twig",
+          "url": "https://github.com/workdone0/twig"
+        },
+        {
+          "name": "vctui",
+          "url": "https://github.com/thebsdbox/vctui"
+        },
+        {
+          "name": "violet",
+          "url": "https://github.com/braheezy/violet"
+        },
+        {
+          "name": "Wikit",
+          "url": "https://github.com/BryanCE/wikit"
+        },
+        {
+          "name": "y509",
+          "url": "https://github.com/kanywst/y509"
+        },
+        {
+          "name": "ygrep",
+          "url": "https://github.com/yetidevworks/ygrep"
+        },
+        {
+          "name": "zlodev",
+          "url": "https://github.com/vandot/zlodev"
+        }
+      ]
+    },
+    {
+      "name": "Docker/LXC/K8s",
+      "projects": [
+        {
+          "name": "Argonaut",
+          "url": "https://github.com/darksworm/argonaut"
+        },
+        {
+          "name": "cruise",
+          "url": "https://github.com/cruise-org/cruise"
+        },
+        {
+          "name": "ctop",
+          "url": "https://github.com/bcicen/ctop"
+        },
+        {
+          "name": "d4s",
+          "url": "https://github.com/jr-k/d4s"
+        },
+        {
+          "name": "dive",
+          "url": "https://github.com/wagoodman/dive"
+        },
+        {
+          "name": "docker-dash",
+          "url": "https://github.com/GustavoCaso/docker-dash"
+        },
+        {
+          "name": "dockly",
+          "url": "https://github.com/lirantal/dockly"
+        },
+        {
+          "name": "DockMate",
+          "url": "https://github.com/shubh-io/dockmate"
+        },
+        {
+          "name": "dockup",
+          "url": "https://github.com/paulo-amaral/dockup"
+        },
+        {
+          "name": "dprs",
+          "url": "https://github.com/durableprogramming/dprs"
+        },
+        {
+          "name": "dry",
+          "url": "https://github.com/moncho/dry"
+        },
+        {
+          "name": "dtop",
+          "url": "https://github.com/amir20/dtop"
+        },
+        {
+          "name": "ducker",
+          "url": "https://github.com/robertpsoane/ducker"
+        },
+        {
+          "name": "e1s",
+          "url": "https://github.com/keidarcy/e1s"
+        },
+        {
+          "name": "eks-node-viewer",
+          "url": "https://github.com/awslabs/eks-node-viewer/"
+        },
+        {
+          "name": "etcd-walker",
+          "url": "https://github.com/nexusriot/etcd-walker/"
+        },
+        {
+          "name": "k8s-tui",
+          "url": "https://github.com/otavioCosta2110/k8s-tui"
+        },
+        {
+          "name": "k9s",
+          "url": "https://github.com/derailed/k9s"
+        },
+        {
+          "name": "kdash",
+          "url": "https://github.com/kdash-rs/kdash"
+        },
+        {
+          "name": "kftui",
+          "url": "https://github.com/hcavarsan/kftray"
+        },
+        {
+          "name": "ktop",
+          "url": "https://github.com/vladimirvivien/ktop"
+        },
+        {
+          "name": "kubetui",
+          "url": "https://github.com/sarub0b0/kubetui"
+        },
+        {
+          "name": "layerx",
+          "url": "https://github.com/deveshctl/layerx"
+        },
+        {
+          "name": "lazycontainer",
+          "url": "https://github.com/andreybleme/lazycontainer"
+        },
+        {
+          "name": "lazydocker",
+          "url": "https://github.com/jesseduffield/lazydocker"
+        },
+        {
+          "name": "lazytrivy",
+          "url": "https://github.com/owenrumney/lazytrivy"
+        },
+        {
+          "name": "lfk",
+          "url": "https://github.com/janosmiko/lfk"
+        },
+        {
+          "name": "oxker",
+          "url": "https://github.com/mrjackwills/oxker"
+        },
+        {
+          "name": "Pocker",
+          "url": "https://github.com/pommee/Pocker"
+        },
+        {
+          "name": "Podman-tui",
+          "url": "https://github.com/containers/podman-tui"
+        },
+        {
+          "name": "sen",
+          "url": "https://github.com/TomasTomecek/sen"
+        },
+        {
+          "name": "SwarmCLI",
+          "url": "https://github.com/Eldara-Tech/swarmcli"
+        },
+        {
+          "name": "talos-pilot",
+          "url": "https://github.com/handfish/talos-pilot"
+        }
+      ]
+    },
+    {
+      "name": "Editors",
+      "projects": [
+        {
+          "name": "amp",
+          "url": "https://github.com/jmacdonald/amp"
+        },
+        {
+          "name": "C-Edit",
+          "url": "https://github.com/velorek1/c-edit"
+        },
+        {
+          "name": "Durdraw",
+          "url": "https://github.com/durdraw/durdraw"
+        },
+        {
+          "name": "edamame",
+          "url": "https://github.com/mijowi/edamame"
+        },
+        {
+          "name": "Edit",
+          "url": "https://github.com/microsoft/edit"
+        },
+        {
+          "name": "flow-control",
+          "url": "https://github.com/neurocyte/flow"
+        },
+        {
+          "name": "Fresh",
+          "url": "https://github.com/sinelaw/fresh"
+        },
+        {
+          "name": "frogmouth",
+          "url": "https://github.com/Textualize/frogmouth"
+        },
+        {
+          "name": "hake",
+          "url": "https://github.com/mithraeums/hako-edit"
+        },
+        {
+          "name": "helix",
+          "url": "https://helix-editor.com/"
+        },
+        {
+          "name": "hexed",
+          "url": "https://codeberg.org/quorend/hexed"
+        },
+        {
+          "name": "kakoune",
+          "url": "http://kakoune.org/"
+        },
+        {
+          "name": "kilo",
+          "url": "https://github.com/antirez/kilo"
+        },
+        {
+          "name": "lazyide",
+          "url": "https://github.com/TysonLabs/lazyide"
+        },
+        {
+          "name": "maki",
+          "url": "https://sr.ht/~bscit/maki/"
+        },
+        {
+          "name": "markln",
+          "url": "https://github.com/xqtr/markln"
+        },
+        {
+          "name": "micro",
+          "url": "https://github.com/micro-editor/micro"
+        },
+        {
+          "name": "nino",
+          "url": "https://github.com/evanlin96069/nino"
+        },
+        {
+          "name": "orbiton",
+          "url": "https://github.com/xyproto/orbiton"
+        },
+        {
+          "name": "PNANA",
+          "url": "https://github.com/Cyxuan0311/PNANA"
+        },
+        {
+          "name": "slap",
+          "url": "https://github.com/slap-editor/slap"
+        },
+        {
+          "name": "thymus",
+          "url": "https://github.com/blademd/thymus"
+        },
+        {
+          "name": "tilde",
+          "url": "https://github.com/gphalkes/tilde"
+        },
+        {
+          "name": "treemd",
+          "url": "https://github.com/Epistates/treemd"
+        },
+        {
+          "name": "turbo",
+          "url": "https://github.com/magiblot/turbo"
+        },
+        {
+          "name": "vis",
+          "url": "https://github.com/martanne/vis"
+        },
+        {
+          "name": "zee",
+          "url": "https://github.com/zee-editor/zee"
+        }
+      ]
+    },
+    {
+      "name": "File Managers",
+      "projects": [
+        {
+          "name": "adbtuifm",
+          "url": "https://github.com/darkhz/adbtuifm"
+        },
+        {
+          "name": "broot",
+          "url": "https://github.com/Canop/broot"
+        },
+        {
+          "name": "deletor",
+          "url": "https://github.com/pashkov256/deletor"
+        },
+        {
+          "name": "elio",
+          "url": "https://github.com/elio-fm/elio"
+        },
+        {
+          "name": "far2l",
+          "url": "https://github.com/elfmz/far2l"
+        },
+        {
+          "name": "FileView",
+          "url": "https://github.com/Hiro-Chiba/fileview"
+        },
+        {
+          "name": "fml",
+          "url": "https://github.com/wick3dr0se/fml"
+        },
+        {
+          "name": "fyzenor",
+          "url": "https://github.com/Bimbok/fyzenor"
+        },
+        {
+          "name": "goful",
+          "url": "https://github.com/anmitsu/goful"
+        },
+        {
+          "name": "lf",
+          "url": "https://github.com/gokcehan/lf"
+        },
+        {
+          "name": "mc",
+          "url": "https://github.com/MidnightCommander/mc"
+        },
+        {
+          "name": "nnn",
+          "url": "https://github.com/jarun/nnn"
+        },
+        {
+          "name": "ntc",
+          "url": "https://codeberg.org/ItsZariep/ntc"
+        },
+        {
+          "name": "ranger",
+          "url": "https://github.com/ranger/ranger"
+        },
+        {
+          "name": "rovr",
+          "url": "https://github.com/NSPC911/rovr"
+        },
+        {
+          "name": "s3duck-tui",
+          "url": "https://github.com/nexusriot/s3duck-tui"
+        },
+        {
+          "name": "sfm",
+          "url": "https://github.com/afify/sfm"
+        },
+        {
+          "name": "superfile",
+          "url": "https://github.com/yorukot/superfile"
+        },
+        {
+          "name": "TUIFIManager",
+          "url": "https://github.com/GiorgosXou/TUIFIManager"
+        },
+        {
+          "name": "Vifm",
+          "url": "https://github.com/vifm/vifm"
+        },
+        {
+          "name": "yazi",
+          "url": "https://github.com/sxyazi/yazi"
+        },
+        {
+          "name": "ytreenova",
+          "url": "https://github.com/robkam/ytreenova"
+        }
+      ]
+    },
+    {
+      "name": "Games",
+      "projects": [
+        {
+          "name": "awkaster",
+          "url": "https://github.com/TheMozg/awk-raycaster"
+        },
+        {
+          "name": "balatrotui",
+          "url": "https://github.com/Passeriform/BalatroTUI"
+        },
+        {
+          "name": "bastet",
+          "url": "https://github.com/fph/bastet"
+        },
+        {
+          "name": "bell-system-sim",
+          "url": "https://github.com/WPTK/bell-system-sim"
+        },
+        {
+          "name": "botany",
+          "url": "https://github.com/jifunks/botany/"
+        },
+        {
+          "name": "brickgame-4bit",
+          "url": "https://github.com/ilyakurdyukov/brickgame-4bit"
+        },
+        {
+          "name": "BrogueCE",
+          "url": "https://github.com/tmewett/BrogueCE"
+        },
+        {
+          "name": "cbonsai",
+          "url": "https://gitlab.com/jallbrit/cbonsai"
+        },
+        {
+          "name": "CHAOS RPG",
+          "url": "https://github.com/Mattbusel/chaos-rpg"
+        },
+        {
+          "name": "chess-tui",
+          "url": "https://github.com/thomas-mauran/chess-tui"
+        },
+        {
+          "name": "cli-chess",
+          "url": "https://github.com/trb346/cli-chess"
+        },
+        {
+          "name": "clidle",
+          "url": "https://github.com/ajeetdsouza/clidle"
+        },
+        {
+          "name": "csol",
+          "url": "https://github.com/nielssp/csol"
+        },
+        {
+          "name": "DOOM-ASCII",
+          "url": "https://github.com/wojciech-graj/doom-ascii"
+        },
+        {
+          "name": "Gameboy Emulator",
+          "url": "https://github.com/gabrielrcouto/php-terminal-gameboy-emulator"
+        },
+        {
+          "name": "GitType",
+          "url": "https://github.com/unhappychoice/gittype"
+        },
+        {
+          "name": "go-life",
+          "url": "https://github.com/sachaos/go-life"
+        },
+        {
+          "name": "gokemon",
+          "url": "https://github.com/nathanieltooley/gokemon"
+        },
+        {
+          "name": "Gravitype",
+          "url": "https://github.com/kanakOS01/gravitype"
+        },
+        {
+          "name": "Greed",
+          "url": "https://gitlab.com/esr/greed"
+        },
+        {
+          "name": "LeTrain",
+          "url": "https://github.com/antoniovazquezaraujo/LeTrain"
+        },
+        {
+          "name": "Maze",
+          "url": "https://github.com/itchyny/maze"
+        },
+        {
+          "name": "Maze TUI",
+          "url": "https://github.com/agl-alexglopez/maze-tui"
+        },
+        {
+          "name": "Micro Snake",
+          "url": "https://github.com/troglobit/snake"
+        },
+        {
+          "name": "Micro Tetris",
+          "url": "https://github.com/troglobit/tetris"
+        },
+        {
+          "name": "minesweeper_4d_rs",
+          "url": "https://github.com/itabesamesa/minesweeper_4d_rs"
+        },
+        {
+          "name": "moon-buggy",
+          "url": "https://github.com/seehuhn/moon-buggy"
+        },
+        {
+          "name": "MyMan",
+          "url": "https://sourceforge.net/projects/myman/"
+        },
+        {
+          "name": "nchess",
+          "url": "https://github.com/billyvinning/nchess"
+        },
+        {
+          "name": "NetHack",
+          "url": "https://github.com/NetHack/NetHack"
+        },
+        {
+          "name": "nInvaders",
+          "url": "http://ninvaders.sourceforge.net/"
+        },
+        {
+          "name": "nSnake",
+          "url": "https://github.com/alexdantas/nSnake"
+        },
+        {
+          "name": "nudoku",
+          "url": "https://github.com/jubalh/nudoku"
+        },
+        {
+          "name": "onx",
+          "url": "https://github.com/jerkyworks/onx"
+        },
+        {
+          "name": "pokete",
+          "url": "https://github.com/lxgr-linux/pokete"
+        },
+        {
+          "name": "Rebels in the sky",
+          "url": "https://github.com/ricott1/rebels-in-the-sky"
+        },
+        {
+          "name": "snake",
+          "url": "https://github.com/wick3dr0se/snake"
+        },
+        {
+          "name": "Square Tic Tac Toe",
+          "url": "https://github.com/learnbyexample/TUI-apps/tree/main/SquareTicTacToe"
+        },
+        {
+          "name": "ssHattrick",
+          "url": "https://github.com/ricott1/sshattrick"
+        },
+        {
+          "name": "sshtron",
+          "url": "https://github.com/zachlatta/sshtron"
+        },
+        {
+          "name": "sssnake",
+          "url": "https://github.com/AngelJumbo/sssnake"
+        },
+        {
+          "name": "steam-tui",
+          "url": "https://github.com/dmadisetti/steam-tui"
+        },
+        {
+          "name": "sudoku-rs",
+          "url": "https://github.com/MitchelPaulin/sudoku-rs"
+        },
+        {
+          "name": "sweeper",
+          "url": "https://github.com/igor47/sweeper"
+        },
+        {
+          "name": "terminal-phase",
+          "url": "https://gitlab.com/dustyweb/terminal-phase"
+        },
+        {
+          "name": "terminal-pong",
+          "url": "https://github.com/IshmamR/terminal.pong"
+        },
+        {
+          "name": "termrex",
+          "url": "https://github.com/SATYADAHAL/termrex"
+        },
+        {
+          "name": "tetro-tui",
+          "url": "https://github.com/Strophox/tetro-tui"
+        },
+        {
+          "name": "tinytetris",
+          "url": "https://github.com/taylorconor/tinytetris"
+        },
+        {
+          "name": "tty-solitaire",
+          "url": "https://github.com/mpereira/tty-solitaire"
+        },
+        {
+          "name": "tui-2048",
+          "url": "https://github.com/ps06756/tui-2048"
+        },
+        {
+          "name": "typeinc",
+          "url": "https://github.com/AnirudhG07/Typeinc"
+        },
+        {
+          "name": "typing-game-cli",
+          "url": "https://github.com/akgondber/typing-game-cli"
+        },
+        {
+          "name": "UniPac",
+          "url": "https://github.com/jesper-olsen/UniPac"
+        },
+        {
+          "name": "wocogo",
+          "url": "https://codeberg.org/kedlubnowski/wocogo"
+        },
+        {
+          "name": "Wordle",
+          "url": "https://github.com/m-dango/raku-wordle/"
+        },
+        {
+          "name": "Zigtris",
+          "url": "https://github.com/ringtailsoftware/zigtris"
+        },
+        {
+          "name": "Zoridor",
+          "url": "https://github.com/ringtailsoftware/zoridor"
+        }
+      ]
+    },
+    {
+      "name": "Libraries",
+      "projects": [
+        {
+          "name": "animpy",
+          "url": "https://github.com/13DoesPython/animpy",
+          "subgroup": "Python"
+        },
+        {
+          "name": "Argenta",
+          "url": "https://github.com/koloideal/Argenta",
+          "subgroup": "Python"
+        },
+        {
+          "name": "blessed",
+          "url": "https://github.com/jquast/blessed",
+          "subgroup": "Python"
+        },
+        {
+          "name": "blessings",
+          "url": "https://github.com/erikrose/blessings",
+          "subgroup": "Python"
+        },
+        {
+          "name": "flexablelib",
+          "url": "https://github.com/Opus-Perpetuus/flexablelib",
+          "subgroup": "Python"
+        },
+        {
+          "name": "notcurses",
+          "url": "https://github.com/dankamongmen/notcurses",
+          "subgroup": "Python"
+        },
+        {
+          "name": "py_cui",
+          "url": "https://github.com/jwlodek/py_cui",
+          "subgroup": "Python"
+        },
+        {
+          "name": "pyTermTk",
+          "url": "https://github.com/ceccopierangiolieugenio/pyTermTk",
+          "subgroup": "Python"
+        },
+        {
+          "name": "Python Prompt Toolkit",
+          "url": "https://github.com/prompt-toolkit/python-prompt-toolkit",
+          "subgroup": "Python"
+        },
+        {
+          "name": "Rich",
+          "url": "https://github.com/Textualize/rich",
+          "subgroup": "Python"
+        },
+        {
+          "name": "textual",
+          "url": "https://github.com/Textualize/textual",
+          "subgroup": "Python"
+        },
+        {
+          "name": "textual-themes",
+          "url": "https://github.com/michaelblaess/textual-themes",
+          "subgroup": "Python"
+        },
+        {
+          "name": "textual-widgets",
+          "url": "https://github.com/michaelblaess/textual-widgets",
+          "subgroup": "Python"
+        },
+        {
+          "name": "UniCurses",
+          "url": "https://github.com/unicurses/unicurses",
+          "subgroup": "Python"
+        },
+        {
+          "name": "urwid",
+          "url": "https://github.com/urwid/urwid",
+          "subgroup": "Python"
+        },
+        {
+          "name": "Vindauga",
+          "url": "https://github.com/gabbpuy/vindauga",
+          "subgroup": "Python"
+        },
+        {
+          "name": "xnano",
+          "url": "https://github.com/hsaeed3/xnano",
+          "subgroup": "Python"
+        },
+        {
+          "name": "bubbletea",
+          "url": "https://github.com/charmbracelet/bubbletea",
+          "subgroup": "GO"
+        },
+        {
+          "name": "gocui",
+          "url": "https://github.com/jroimartin/gocui",
+          "subgroup": "GO"
+        },
+        {
+          "name": "pterm",
+          "url": "https://github.com/pterm/pterm/",
+          "subgroup": "GO"
+        },
+        {
+          "name": "stickers",
+          "url": "https://github.com/76creates/stickers",
+          "subgroup": "GO"
+        },
+        {
+          "name": "tcell",
+          "url": "https://github.com/gdamore/tcell",
+          "subgroup": "GO"
+        },
+        {
+          "name": "tview",
+          "url": "https://github.com/rivo/tview/",
+          "subgroup": "GO"
+        },
+        {
+          "name": "AnbUI",
+          "url": "https://github.com/oerg866/anbui",
+          "subgroup": "C"
+        },
+        {
+          "name": "libuv",
+          "url": "https://github.com/libuv/libuv",
+          "subgroup": "C"
+        },
+        {
+          "name": "ncurses",
+          "url": "https://invisible-island.net/ncurses/announce.html",
+          "subgroup": "C"
+        },
+        {
+          "name": "tuibox",
+          "url": "https://github.com/Cubified/tuibox",
+          "subgroup": "C"
+        },
+        {
+          "name": "ASCII_Board_Game_Engine",
+          "url": "https://github.com/tjunruh/ASCII_Board_Game_Engine",
+          "subgroup": "C++"
+        },
+        {
+          "name": "ConsoleCraftEngine",
+          "url": "https://github.com/ural89/ConsoleCraftEngine",
+          "subgroup": "C++"
+        },
+        {
+          "name": "FINAL CUT",
+          "url": "https://github.com/gansm/finalcut",
+          "subgroup": "C++"
+        },
+        {
+          "name": "FTXUI",
+          "url": "https://github.com/ArthurSonzogni/FTXUI",
+          "subgroup": "C++"
+        },
+        {
+          "name": "GGUI",
+          "url": "https://github.com/Gabidal/GGUI",
+          "subgroup": "C++"
+        },
+        {
+          "name": "imtui",
+          "url": "https://github.com/ggerganov/imtui",
+          "subgroup": "C++"
+        },
+        {
+          "name": "koto",
+          "url": "https://github.com/saber-88/koto",
+          "subgroup": "C++"
+        },
+        {
+          "name": "rang",
+          "url": "https://github.com/agauniyal/rang",
+          "subgroup": "C++"
+        },
+        {
+          "name": "termdb",
+          "url": "https://github.com/agauniyal/termdb",
+          "subgroup": "C++"
+        },
+        {
+          "name": "Tui Widgets",
+          "url": "https://github.com/tuiwidgets/tuiwidgets",
+          "subgroup": "C++"
+        },
+        {
+          "name": "tvision",
+          "url": "https://github.com/magiblot/tvision",
+          "subgroup": "C++"
+        },
+        {
+          "name": "uvw",
+          "url": "https://github.com/skypjack/uvw",
+          "subgroup": "C++"
+        },
+        {
+          "name": "xtd",
+          "url": "https://github.com/gammasoft71/xtd",
+          "subgroup": "C++"
+        },
+        {
+          "name": "casciian",
+          "url": "https://github.com/crramirez/casciian",
+          "subgroup": "Java"
+        },
+        {
+          "name": "Jexer",
+          "url": "https://gitlab.com/AutumnMeowMeow/jexer",
+          "subgroup": "Java"
+        },
+        {
+          "name": "Lanterna",
+          "url": "https://github.com/mabe02/lanterna",
+          "subgroup": "Java"
+        },
+        {
+          "name": "TamboUI",
+          "url": "https://github.com/tamboui/tamboui",
+          "subgroup": "Java"
+        },
+        {
+          "name": "TUI4J",
+          "url": "https://github.com/WilliamAGH/tui4j",
+          "subgroup": "Java"
+        },
+        {
+          "name": "Consolonia",
+          "url": "https://github.com/Consolonia/Consolonia",
+          "subgroup": ".NET"
+        },
+        {
+          "name": "Elaris.UI",
+          "url": "https://github.com/ambystechcom/Ambystech.Elaris.UI",
+          "subgroup": ".NET"
+        },
+        {
+          "name": "Hex1b",
+          "url": "https://github.com/mitchdenny/hex1b",
+          "subgroup": ".NET"
+        },
+        {
+          "name": "RazorConsole",
+          "url": "https://github.com/RazorConsole/RazorConsole",
+          "subgroup": ".NET"
+        },
+        {
+          "name": "SharpConsoleUI",
+          "url": "https://github.com/nickprotop/ConsoleEx",
+          "subgroup": ".NET"
+        },
+        {
+          "name": "Spectre.Console",
+          "url": "https://github.com/spectreconsole/spectre.console",
+          "subgroup": ".NET"
+        },
+        {
+          "name": "Terminal.Gui",
+          "url": "https://github.com/tui-cs/Terminal.Gui",
+          "subgroup": ".NET"
+        },
+        {
+          "name": "AppCUI-rs",
+          "url": "https://github.com/gdt050579/AppCUI-rs",
+          "subgroup": "Rust"
+        },
+        {
+          "name": "iocraft",
+          "url": "https://github.com/ccbrown/iocraft",
+          "subgroup": "Rust"
+        },
+        {
+          "name": "Ratatui",
+          "url": "https://github.com/ratatui/ratatui",
+          "subgroup": "Rust"
+        },
+        {
+          "name": "Ratatui Kit",
+          "url": "https://github.com/yexiyue/ratatui-kit",
+          "subgroup": "Rust"
+        },
+        {
+          "name": "tui-input",
+          "url": "https://github.com/sayanarijit/tui-input",
+          "subgroup": "Rust"
+        },
+        {
+          "name": "Ashen",
+          "url": "https://github.com/colinta/Ashen",
+          "subgroup": "Other"
+        },
+        {
+          "name": "blessed",
+          "url": "https://github.com/chjj/blessed",
+          "subgroup": "Other"
+        },
+        {
+          "name": "dart_tui",
+          "url": "https://github.com/codenameakshay/dart_tui",
+          "subgroup": "Other"
+        },
+        {
+          "name": "gum",
+          "url": "https://github.com/charmbracelet/gum",
+          "subgroup": "Other"
+        },
+        {
+          "name": "ink",
+          "url": "https://github.com/vadimdemedes/ink",
+          "subgroup": "Other"
+        },
+        {
+          "name": "ink-web",
+          "url": "https://github.com/cjroth/ink-web",
+          "subgroup": "Other"
+        },
+        {
+          "name": "Melker",
+          "url": "https://melker.sh",
+          "subgroup": "Other"
+        },
+        {
+          "name": "moulti",
+          "url": "https://moulti.run/",
+          "subgroup": "Other"
+        },
+        {
+          "name": "nimwave",
+          "url": "https://github.com/ansiwave/nimwave",
+          "subgroup": "Other"
+        },
+        {
+          "name": "nocterm",
+          "url": "https://github.com/Norbert515/nocterm",
+          "subgroup": "Other"
+        },
+        {
+          "name": "OpenTUI",
+          "url": "https://github.com/anomalyco/opentui",
+          "subgroup": "Other"
+        },
+        {
+          "name": "php-tui",
+          "url": "https://github.com/php-tui/php-tui",
+          "subgroup": "Other"
+        },
+        {
+          "name": "Raxol",
+          "url": "https://github.com/DROOdotFOO/raxol",
+          "subgroup": "Other"
+        },
+        {
+          "name": "termbox2",
+          "url": "https://github.com/termbox/termbox2",
+          "subgroup": "Other"
+        },
+        {
+          "name": "TermDOM",
+          "url": "https://github.com/bikeshaving/termdom",
+          "subgroup": "Other"
+        },
+        {
+          "name": "TermGL",
+          "url": "https://github.com/wojciech-graj/TermGL",
+          "subgroup": "Other"
+        },
+        {
+          "name": "Thermage",
+          "url": "https://github.com/thermage/thermage",
+          "subgroup": "Other"
+        }
+      ]
+    },
+    {
+      "name": "Messaging",
+      "projects": [
+        {
+          "name": "aerc",
+          "url": "https://aerc-mail.org/"
+        },
+        {
+          "name": "alpine",
+          "url": "https://alpineapp.email/"
+        },
+        {
+          "name": "basalt",
+          "url": "https://github.com/erikjuhani/basalt"
+        },
+        {
+          "name": "concord",
+          "url": "https://github.com/chojs23/concord"
+        },
+        {
+          "name": "Devzat",
+          "url": "https://github.com/quackduck/devzat"
+        },
+        {
+          "name": "dexchat",
+          "url": "https://github.com/dexchat/dex"
+        },
+        {
+          "name": "discordo",
+          "url": "https://github.com/ayn2op/discordo"
+        },
+        {
+          "name": "endcord",
+          "url": "https://github.com/sparklost/endcord"
+        },
+        {
+          "name": "gomuks",
+          "url": "https://github.com/gomuks/gomuks"
+        },
+        {
+          "name": "gurk-rs",
+          "url": "https://github.com/boxdot/gurk-rs"
+        },
+        {
+          "name": "iamb",
+          "url": "https://iamb.chat"
+        },
+        {
+          "name": "instagram-cli",
+          "url": "https://github.com/supreme-gg-gg/instagram-cli"
+        },
+        {
+          "name": "irssi",
+          "url": "https://irssi.org/"
+        },
+        {
+          "name": "local-chat",
+          "url": "https://github.com/DongGunYoon/local-chat"
+        },
+        {
+          "name": "marchat",
+          "url": "https://github.com/Cod-e-Codes/marchat"
+        },
+        {
+          "name": "mastui",
+          "url": "https://github.com/kimusan/mastui"
+        },
+        {
+          "name": "matcha",
+          "url": "https://github.com/floatpane/matcha"
+        },
+        {
+          "name": "matterhorn",
+          "url": "https://github.com/matterhorn-chat/matterhorn"
+        },
+        {
+          "name": "mcabber",
+          "url": "https://mcabber.com/"
+        },
+        {
+          "name": "meli",
+          "url": "https://meli.delivery/"
+        },
+        {
+          "name": "Mutt",
+          "url": "https://gitlab.com/muttmua/mutt"
+        },
+        {
+          "name": "nchat",
+          "url": "https://github.com/d99kris/nchat"
+        },
+        {
+          "name": "nomadnet",
+          "url": "https://github.com/markqvist/NomadNet"
+        },
+        {
+          "name": "nostratui",
+          "url": "https://github.com/adamm-xyz/nostratui"
+        },
+        {
+          "name": "nostui",
+          "url": "https://github.com/akiomik/nostui"
+        },
+        {
+          "name": "Profanity",
+          "url": "https://profanity-im.github.io"
+        },
+        {
+          "name": "rtg",
+          "url": "https://github.com/bercly0b/rtg"
+        },
+        {
+          "name": "sclack",
+          "url": "https://github.com/haskellcamargo/sclack"
+        },
+        {
+          "name": "scli",
+          "url": "https://github.com/isamert/scli/"
+        },
+        {
+          "name": "Slack-term",
+          "url": "https://github.com/jpbruinsslot/slack-term"
+        },
+        {
+          "name": "sup",
+          "url": "https://github.com/sup-heliotrope/sup"
+        },
+        {
+          "name": "SuperChat",
+          "url": "https://github.com/serialexp/superchat"
+        },
+        {
+          "name": "tele",
+          "url": "https://github.com/sorokin-vladimir/tele"
+        },
+        {
+          "name": "tgt",
+          "url": "https://github.com/FedericoBruzzone/tgt"
+        },
+        {
+          "name": "toot",
+          "url": "https://github.com/ihabunek/toot"
+        },
+        {
+          "name": "toxic",
+          "url": "https://github.com/JFreegman/toxic/"
+        },
+        {
+          "name": "tuisky",
+          "url": "https://github.com/sugyan/tuisky"
+        },
+        {
+          "name": "tuix",
+          "url": "https://github.com/pythops/tuix"
+        },
+        {
+          "name": "tut",
+          "url": "https://github.com/RasmusLindroth/tut"
+        },
+        {
+          "name": "twitch-tui",
+          "url": "https://github.com/Xithrius/twitch-tui"
+        },
+        {
+          "name": "Weechat",
+          "url": "https://weechat.org/"
+        },
+        {
+          "name": "zulip-terminal",
+          "url": "https://github.com/zulip/zulip-terminal"
+        }
+      ]
+    },
+    {
+      "name": "Miscellaneous",
+      "projects": [
+        {
+          "name": "arttime",
+          "url": "https://github.com/poetaman/arttime"
+        },
+        {
+          "name": "asciiMol",
+          "url": "https://github.com/dewberryants/asciiMol"
+        },
+        {
+          "name": "bluetui",
+          "url": "https://github.com/pythops/bluetui"
+        },
+        {
+          "name": "bluetuith",
+          "url": "https://github.com/bluetuith-org/bluetuith"
+        },
+        {
+          "name": "Caligula",
+          "url": "https://github.com/ifd3f/caligula"
+        },
+        {
+          "name": "Captain's log",
+          "url": "https://github.com/NikolaDucak/caps-log"
+        },
+        {
+          "name": "cava",
+          "url": "https://github.com/karlstav/cava"
+        },
+        {
+          "name": "cfdisk",
+          "url": "https://github.com/util-linux/util-linux"
+        },
+        {
+          "name": "cgdisk",
+          "url": "https://www.rodsbooks.com/gdisk/cgdisk-walkthrough.html"
+        },
+        {
+          "name": "Clanki",
+          "url": "https://github.com/alvenw/clanki"
+        },
+        {
+          "name": "codename-generator",
+          "url": "https://github.com/michaelblaess/codename-generator"
+        },
+        {
+          "name": "CrunchyCleaner",
+          "url": "https://github.com/knuspii/crunchycleaner"
+        },
+        {
+          "name": "csvlens",
+          "url": "https://github.com/YS-L/csvlens"
+        },
+        {
+          "name": "diary",
+          "url": "https://github.com/actuday6418/Diary"
+        },
+        {
+          "name": "DigiSurf",
+          "url": "https://github.com/SeanMcLoughlin/digisurf"
+        },
+        {
+          "name": "diskonaut",
+          "url": "https://github.com/imsnif/diskonaut"
+        },
+        {
+          "name": "dua-cli",
+          "url": "https://github.com/byron/dua-cli"
+        },
+        {
+          "name": "distrobox-tui",
+          "url": "https://github.com/phanirithvij/distrobox-tui"
+        },
+        {
+          "name": "dupster",
+          "url": "https://github.com/karimz1/dupster"
+        },
+        {
+          "name": "ec2-instance-selector",
+          "url": "https://github.com/aws/amazon-ec2-instance-selector"
+        },
+        {
+          "name": "emu2",
+          "url": "https://github.com/dmsc/emu2"
+        },
+        {
+          "name": "flawz",
+          "url": "https://github.com/orhun/flawz"
+        },
+        {
+          "name": "fnf",
+          "url": "https://github.com/leo-arch/fnf"
+        },
+        {
+          "name": "fzf",
+          "url": "https://github.com/junegunn/fzf"
+        },
+        {
+          "name": "gdu",
+          "url": "https://github.com/dundee/gdu"
+        },
+        {
+          "name": "godap",
+          "url": "https://github.com/Macmod/godap"
+        },
+        {
+          "name": "golazo",
+          "url": "https://github.com/0xjuanma/golazo"
+        },
+        {
+          "name": "gpg-tui",
+          "url": "https://github.com/orhun/gpg-tui"
+        },
+        {
+          "name": "HumBLE Explorer",
+          "url": "https://github.com/koenvervloesem/humble-explorer"
+        },
+        {
+          "name": "impala",
+          "url": "https://github.com/pythops/impala"
+        },
+        {
+          "name": "isw",
+          "url": "https://gitlab.com/thom-cameron/isw"
+        },
+        {
+          "name": "jrnl",
+          "url": "https://jrnl.sh/"
+        },
+        {
+          "name": "keydex",
+          "url": "https://github.com/shikaan/keydex"
+        },
+        {
+          "name": "lazynginx",
+          "url": "https://github.com/giacomomasseron/lazynginx"
+        },
+        {
+          "name": "LearnByExample",
+          "url": "https://github.com/learnbyexample/TUI-apps"
+        },
+        {
+          "name": "linecast",
+          "url": "https://github.com/ashuttl/linecast"
+        },
+        {
+          "name": "lnav",
+          "url": "https://lnav.org/"
+        },
+        {
+          "name": "mac-cleanup-go",
+          "url": "https://github.com/2ykwang/mac-cleanup-go"
+        },
+        {
+          "name": "mapscii",
+          "url": "https://github.com/rastapasta/mapscii"
+        },
+        {
+          "name": "moc",
+          "url": "https://moc.daper.net/download"
+        },
+        {
+          "name": "Mole",
+          "url": "https://github.com/tw93/Mole"
+        },
+        {
+          "name": "moribito",
+          "url": "https://github.com/ericschmar/moribito"
+        },
+        {
+          "name": "mqttui",
+          "url": "https://github.com/EdJoPaTo/mqttui"
+        },
+        {
+          "name": "NanoCore",
+          "url": "https://github.com/AfaanBilal/NanoCore"
+        },
+        {
+          "name": "nbtui",
+          "url": "https://codeberg.org/ItsZariep/nbtui"
+        },
+        {
+          "name": "ncdu",
+          "url": "https://dev.yorhel.nl/ncdu"
+        },
+        {
+          "name": "nemu",
+          "url": "https://github.com/nemuTUI/nemu"
+        },
+        {
+          "name": "neoss",
+          "url": "https://github.com/PabloLec/neoss"
+        },
+        {
+          "name": "nmtui",
+          "url": "https://developer.gnome.org/NetworkManager/stable/nmtui.html"
+        },
+        {
+          "name": "oeis-tui",
+          "url": "https://github.com/hako/oeis-tui"
+        },
+        {
+          "name": "oha",
+          "url": "https://github.com/hatoo/oha"
+        },
+        {
+          "name": "packemon",
+          "url": "https://github.com/ddddddO/packemon"
+        },
+        {
+          "name": "pass-cli",
+          "url": "https://github.com/reyamira/pass-cli"
+        },
+        {
+          "name": "passtui",
+          "url": "https://github.com/fjmoralesp/passtui"
+        },
+        {
+          "name": "PesterExplorer",
+          "url": "https://github.com/HeyItsGilbert/PesterExplorer"
+        },
+        {
+          "name": "physics-TUI",
+          "url": "https://github.com/ClaudioRMalvino/Physics-TUI"
+        },
+        {
+          "name": "pug",
+          "url": "https://github.com/leg100/pug"
+        },
+        {
+          "name": "recoverpy",
+          "url": "https://github.com/PabloLec/recoverpy"
+        },
+        {
+          "name": "redu",
+          "url": "https://github.com/drdo/redu"
+        },
+        {
+          "name": "rocket.term",
+          "url": "https://github.com/gerstner-hub/rocket.term"
+        },
+        {
+          "name": "sbb-tui",
+          "url": "https://github.com/necrom4/sbb-tui"
+        },
+        {
+          "name": "smassh",
+          "url": "https://github.com/kraanzu/smassh"
+        },
+        {
+          "name": "steam_friends_list_tui",
+          "url": "https://github.com/AdamWHY2K/steam_friends_list_tui"
+        },
+        {
+          "name": "Systemd-manager-tui",
+          "url": "https://github.com/matheus-git/systemd-manager-tui"
+        },
+        {
+          "name": "tab-pal",
+          "url": "https://github.com/ben-nour/tab-pal"
+        },
+        {
+          "name": "tcpterm",
+          "url": "https://github.com/sachaos/tcpterm"
+        },
+        {
+          "name": "term.everything",
+          "url": "https://github.com/mmulet/term.everything"
+        },
+        {
+          "name": "terminalperiodictable",
+          "url": "https://github.com/velorek1/terminalperiodictable"
+        },
+        {
+          "name": "termshark",
+          "url": "https://github.com/gcla/termshark"
+        },
+        {
+          "name": "thokr",
+          "url": "https://github.com/jrnxf/thokr"
+        },
+        {
+          "name": "tlock",
+          "url": "https://github.com/eklairs/tlock"
+        },
+        {
+          "name": "tray-tui",
+          "url": "https://github.com/Levizor/tray-tui"
+        },
+        {
+          "name": "try-rs",
+          "url": "https://github.com/tassiovirginio/try-rs/"
+        },
+        {
+          "name": "tttui",
+          "url": "https://github.com/reidoboss/tttui"
+        },
+        {
+          "name": "ttyper",
+          "url": "https://github.com/max-niederman/ttyper"
+        },
+        {
+          "name": "tui-shop",
+          "url": "https://github.com/rainbow-sh/tui-shop"
+        },
+        {
+          "name": "tweakcc",
+          "url": "https://github.com/Piebald-AI/tweakcc"
+        },
+        {
+          "name": "typtea",
+          "url": "https://github.com/ashish0kumar/typtea"
+        },
+        {
+          "name": "vortix",
+          "url": "https://github.com/Harry-kp/vortix"
+        },
+        {
+          "name": "wavemon",
+          "url": "https://github.com/uoaerg/wavemon"
+        },
+        {
+          "name": "wb",
+          "url": "https://github.com/mmertgunduz/wb"
+        },
+        {
+          "name": "wego",
+          "url": "https://github.com/schachmat/wego"
+        },
+        {
+          "name": "WG Commander",
+          "url": "https://github.com/andrianbdn/wg-cmd"
+        },
+        {
+          "name": "wifitui",
+          "url": "https://github.com/shazow/wifitui"
+        },
+        {
+          "name": "WifUI",
+          "url": "https://github.com/sohamw03/wifui"
+        },
+        {
+          "name": "wlctl",
+          "url": "https://github.com/aashish-thapa/wlctl"
+        },
+        {
+          "name": "wttr.in",
+          "url": "https://github.com/chubin/wttr.in"
+        },
+        {
+          "name": "wwlog",
+          "url": "https://github.com/ali5ter/wwlog"
+        },
+        {
+          "name": "x-cmd",
+          "url": "https://github.com/x-cmd/x-cmd"
+        },
+        {
+          "name": "xplr",
+          "url": "https://github.com/sayanarijit/xplr"
+        },
+        {
+          "name": "ytunnel",
+          "url": "https://github.com/yetidevworks/ytunnel"
+        }
+      ]
+    },
+    {
+      "name": "Multimedia",
+      "projects": [
+        {
+          "name": "ani-l",
+          "url": "https://github.com/komposer-aml/ani-l"
+        },
+        {
+          "name": "asak",
+          "url": "https://github.com/chaosprint/asak"
+        },
+        {
+          "name": "bookokrat",
+          "url": "https://github.com/bugzmanov/bookokrat"
+        },
+        {
+          "name": "chafa",
+          "url": "https://hpjansson.org/chafa/"
+        },
+        {
+          "name": "cmdpxl",
+          "url": "https://github.com/knosmos/cmdpxl"
+        },
+        {
+          "name": "cmus",
+          "url": "https://cmus.github.io/"
+        },
+        {
+          "name": "ctune",
+          "url": "https://github.com/An7ar35/ctune"
+        },
+        {
+          "name": "draw",
+          "url": "https://github.com/maaslalani/draw"
+        },
+        {
+          "name": "fancy-cat",
+          "url": "https://github.com/freref/fancy-cat"
+        },
+        {
+          "name": "favicon-editor",
+          "url": "https://github.com/xyproto/favicon-editor"
+        },
+        {
+          "name": "gadacz",
+          "url": "https://github.com/rareitems/gadacz"
+        },
+        {
+          "name": "GopherTube",
+          "url": "https://github.com/krishnassh/gophertube"
+        },
+        {
+          "name": "Gorae",
+          "url": "https://github.com/Han8931/gorae"
+        },
+        {
+          "name": "goweeb",
+          "url": "https://github.com/EliasLd/goweeb"
+        },
+        {
+          "name": "image-sorter",
+          "url": "https://github.com/jgalat/image-sorter"
+        },
+        {
+          "name": "invidtui",
+          "url": "https://github.com/darkhz/invidtui"
+        },
+        {
+          "name": "jellyfin-tui",
+          "url": "https://github.com/dhonus/jellyfin-tui"
+        },
+        {
+          "name": "kew",
+          "url": "https://github.com/ravachol/kew"
+        },
+        {
+          "name": "line",
+          "url": "https://github.com/pd3v/line"
+        },
+        {
+          "name": "MAL-Cli",
+          "url": "https://github.com/L4z3x/mal-cli"
+        },
+        {
+          "name": "managarr",
+          "url": "https://github.com/Dark-Alex-17/managarr"
+        },
+        {
+          "name": "mangap",
+          "url": "https://github.com/hongnoul/mangap"
+        },
+        {
+          "name": "manga-tui",
+          "url": "https://github.com/josueBarretogit/manga-tui"
+        },
+        {
+          "name": "marstui-audio",
+          "url": "https://github.com/schooldanlp6/marstui-rustio"
+        },
+        {
+          "name": "mps-youtube",
+          "url": "https://github.com/mps-youtube/yewtube"
+        },
+        {
+          "name": "mpv-music",
+          "url": "https://github.com/FurqanHun/mpv-music"
+        },
+        {
+          "name": "mpvc",
+          "url": "https://github.com/gmt4/mpvc"
+        },
+        {
+          "name": "MusicTUI",
+          "url": "https://github.com/anthonymaley/MusicTUI"
+        },
+        {
+          "name": "nap",
+          "url": "https://nap.sourceforge.net/"
+        },
+        {
+          "name": "ncspot",
+          "url": "https://github.com/hrkfdn/ncspot"
+        },
+        {
+          "name": "NoctaVox",
+          "url": "https://github.com/Jaxx497/NoctaVox"
+        },
+        {
+          "name": "ostui",
+          "url": "https://git.sr.ht/~ser/ostui"
+        },
+        {
+          "name": "pipe-viewer",
+          "url": "https://github.com/trizen/pipe-viewer"
+        },
+        {
+          "name": "pyradio",
+          "url": "https://github.com/coderholic/pyradio"
+        },
+        {
+          "name": "RadioGoGo",
+          "url": "https://github.com/matteo-pacini/RadioGoGo"
+        },
+        {
+          "name": "Relax-player",
+          "url": "https://github.com/ebithril/relax-player"
+        },
+        {
+          "name": "retro-amp",
+          "url": "https://github.com/michaelblaess/retro-amp"
+        },
+        {
+          "name": "rmpc",
+          "url": "https://rmpc.mierak.dev/"
+        },
+        {
+          "name": "roku-cli",
+          "url": "https://github.com/winsbe01/roku-tui"
+        },
+        {
+          "name": "rustune",
+          "url": "https://github.com/dzulfikar08/rustune"
+        },
+        {
+          "name": "rusty-pipes",
+          "url": "https://github.com/dividebysandwich/rusty-pipes"
+        },
+        {
+          "name": "sgram-tui",
+          "url": "https://github.com/arian-shamaei/sgram-tui"
+        },
+        {
+          "name": "spotatui",
+          "url": "https://github.com/LargeModGames/spotatui"
+        },
+        {
+          "name": "spotify-player",
+          "url": "https://github.com/aome510/spotify-player"
+        },
+        {
+          "name": "spotui",
+          "url": "https://github.com/ceuk/spotui"
+        },
+        {
+          "name": "tdf",
+          "url": "https://github.com/itsjunetime/tdf"
+        },
+        {
+          "name": "terminal-yt",
+          "url": "https://github.com/jooooscha/terminal-yt"
+        },
+        {
+          "name": "termusic",
+          "url": "https://github.com/tramhao/termusic"
+        },
+        {
+          "name": "textual-paint",
+          "url": "https://github.com/1j01/textual-paint"
+        },
+        {
+          "name": "timg",
+          "url": "https://github.com/hzeller/timg"
+        },
+        {
+          "name": "tizonia-openmax-il",
+          "url": "https://github.com/tizonia/tizonia-openmax-il"
+        },
+        {
+          "name": "tortuise",
+          "url": "https://github.com/buildoak/tortuise"
+        },
+        {
+          "name": "Trophy",
+          "url": "https://github.com/taigrr/trophy"
+        },
+        {
+          "name": "Tanko",
+          "url": "https://github.com/Alexandro521/Tanko"
+        },
+        {
+          "name": "upiano",
+          "url": "https://github.com/eliasdorneles/upiano"
+        },
+        {
+          "name": "valveFM",
+          "url": "https://github.com/zorig/valvefm"
+        },
+        {
+          "name": "vlc",
+          "url": "https://github.com/videolan/vlc"
+        },
+        {
+          "name": "waves",
+          "url": "https://github.com/llehouerou/waves"
+        },
+        {
+          "name": "wiremix",
+          "url": "https://github.com/tsowell/wiremix"
+        },
+        {
+          "name": "xytz",
+          "url": "https://github.com/xdagiz/xytz"
+        },
+        {
+          "name": "ytdl-tui",
+          "url": "https://github.com/darky/ytdl-tui"
+        },
+        {
+          "name": "ytfzf",
+          "url": "https://github.com/pystardust/ytfzf"
+        },
+        {
+          "name": "ytui-music",
+          "url": "https://github.com/sudipghimire533/ytui-music"
+        }
+      ]
+    },
+    {
+      "name": "Productivity",
+      "projects": [
+        {
+          "name": "abook",
+          "url": "https://abook.sourceforge.io/"
+        },
+        {
+          "name": "awsui",
+          "url": "https://github.com/junminhong/awsui"
+        },
+        {
+          "name": "Bada",
+          "url": "https://github.com/Han8931/bada"
+        },
+        {
+          "name": "Bagels",
+          "url": "https://github.com/EnhancedJax/Bagels"
+        },
+        {
+          "name": "budget-tracker-tui",
+          "url": "https://github.com/Feromond/budget-tracker-tui"
+        },
+        {
+          "name": "calcure",
+          "url": "https://github.com/anufrievroman/calcure"
+        },
+        {
+          "name": "calcurse",
+          "url": "https://calcurse.org/"
+        },
+        {
+          "name": "christophorus",
+          "url": "https://github.com/michaelblaess/christophorus"
+        },
+        {
+          "name": "Chronos",
+          "url": "https://github.com/samuelstranges/chronos"
+        },
+        {
+          "name": "clipse",
+          "url": "https://github.com/savedra1/clipse"
+        },
+        {
+          "name": "Desktop-TUI",
+          "url": "https://github.com/Julien-cpsn/desktop-tui"
+        },
+        {
+          "name": "doxx",
+          "url": "https://github.com/bgreenwell/doxx"
+        },
+        {
+          "name": "drako",
+          "url": "https://github.com/lucky7xz/drako"
+        },
+        {
+          "name": "dvtm",
+          "url": "https://github.com/martanne/dvtm"
+        },
+        {
+          "name": "fjira",
+          "url": "https://github.com/mk-5/fjira"
+        },
+        {
+          "name": "fuzz.fish",
+          "url": "https://github.com/jedipunkz/fuzz.fish"
+        },
+        {
+          "name": "GeekCalendar",
+          "url": "https://github.com/fearlessgeekmedia/GeekCalendar"
+        },
+        {
+          "name": "Glow",
+          "url": "https://github.com/charmbracelet/glow"
+        },
+        {
+          "name": "gocheat",
+          "url": "https://github.com/Achno/gocheat"
+        },
+        {
+          "name": "h-m-m",
+          "url": "https://github.com/nadrad/h-m-m"
+        },
+        {
+          "name": "helm",
+          "url": "https://github.com/0xjuanma/helm"
+        },
+        {
+          "name": "hledger-ui",
+          "url": "https://github.com/hledgerorg/hledger"
+        },
+        {
+          "name": "hnjobs",
+          "url": "https://github.com/mwinters0/hnjobs"
+        },
+        {
+          "name": "HydroFetch",
+          "url": "https://github.com/Henriquehnnm/hydrofetch"
+        },
+        {
+          "name": "HydroToDo",
+          "url": "https://github.com/Henriquehnnm/hydrotodo"
+        },
+        {
+          "name": "hygg",
+          "url": "https://github.com/kruseio/hygg"
+        },
+        {
+          "name": "intelli-shell",
+          "url": "https://github.com/lasantosr/intelli-shell"
+        },
+        {
+          "name": "jiratui",
+          "url": "https://github.com/whyisdifficult/jiratui"
+        },
+        {
+          "name": "Judo",
+          "url": "https://github.com/giacomopiccinini/judo"
+        },
+        {
+          "name": "kabmat",
+          "url": "https://github.com/PlankCipher/kabmat"
+        },
+        {
+          "name": "kanban",
+          "url": "https://github.com/kanban-rs/kanban"
+        },
+        {
+          "name": "kanban-python",
+          "url": "https://github.com/Zaloog/kanban-python"
+        },
+        {
+          "name": "khal",
+          "url": "https://github.com/pimutils/khal"
+        },
+        {
+          "name": "LazySSH",
+          "url": "https://github.com/adembc/lazyssh"
+        },
+        {
+          "name": "leetrs",
+          "url": "https://github.com/shadowmkj/leetrs"
+        },
+        {
+          "name": "levite",
+          "url": "https://github.com/RauliL/levite"
+        },
+        {
+          "name": "linear-tui",
+          "url": "https://github.com/roeyazroel/linear-tui"
+        },
+        {
+          "name": "longbridge-terminal",
+          "url": "https://github.com/longbridge/longbridge-terminal"
+        },
+        {
+          "name": "lssh",
+          "url": "https://github.com/blacknon/lssh"
+        },
+        {
+          "name": "mcfly",
+          "url": "https://github.com/cantino/mcfly"
+        },
+        {
+          "name": "monolog",
+          "url": "https://github.com/maksmas/monolog"
+        },
+        {
+          "name": "multranslate",
+          "url": "https://github.com/Lifailon/multranslate"
+        },
+        {
+          "name": "mynav",
+          "url": "https://github.com/GianlucaP106/mynav"
+        },
+        {
+          "name": "nless",
+          "url": "https://github.com/mpryor/nothing-less"
+        },
+        {
+          "name": "numr",
+          "url": "https://github.com/nasedkinpv/numr"
+        },
+        {
+          "name": "openmux",
+          "url": "https://github.com/monotykamary/openmux"
+        },
+        {
+          "name": "Paca",
+          "url": "https://github.com/wes/paca"
+        },
+        {
+          "name": "pagerduty-tui",
+          "url": "https://github.com/Mk555/pagerduty-tui"
+        },
+        {
+          "name": "patat",
+          "url": "https://github.com/jaspervdj/patat"
+        },
+        {
+          "name": "pdiary",
+          "url": "https://github.com/manipuladordedados/pdiary"
+        },
+        {
+          "name": "pkm",
+          "url": "https://github.com/wick3dr0se/pkm"
+        },
+        {
+          "name": "pomo",
+          "url": "https://github.com/Bahaaio/pomo"
+        },
+        {
+          "name": "portfolio_rs",
+          "url": "https://github.com/MarkusZoppelt/portfolio_rs"
+        },
+        {
+          "name": "pream-team",
+          "url": "https://github.com/nikoladucak/pream-team/"
+        },
+        {
+          "name": "presenterm",
+          "url": "https://github.com/mfontanini/presenterm"
+        },
+        {
+          "name": "procmux",
+          "url": "https://github.com/napisani/procmux"
+        },
+        {
+          "name": "productivity-timer",
+          "url": "https://github.com/h-sifat/productivity-timer"
+        },
+        {
+          "name": "sc-im",
+          "url": "https://github.com/andmarti1424/sc-im"
+        },
+        {
+          "name": "SheetsUI",
+          "url": "https://github.com/zaphar/sheetsui"
+        },
+        {
+          "name": "slides",
+          "url": "https://github.com/maaslalani/slides"
+        },
+        {
+          "name": "ssh-slides",
+          "url": "https://github.com/ivantsepp/ssh-slides"
+        },
+        {
+          "name": "sshm",
+          "url": "https://github.com/gu1llaum-3/sshm"
+        },
+        {
+          "name": "Suvadu",
+          "url": "https://github.com/AppachiTech/suvadu"
+        },
+        {
+          "name": "Tabiew",
+          "url": "https://github.com/shshemi/tabiew"
+        },
+        {
+          "name": "taskline",
+          "url": "https://github.com/perryrh0dan/taskline"
+        },
+        {
+          "name": "taskwarrior-tui",
+          "url": "https://github.com/kdheepak/taskwarrior-tui"
+        },
+        {
+          "name": "television",
+          "url": "https://github.com/alexpasmantier/television"
+        },
+        {
+          "name": "termscp",
+          "url": "https://github.com/veeso/termscp"
+        },
+        {
+          "name": "tiki",
+          "url": "https://github.com/boolean-maybe/tiki"
+        },
+        {
+          "name": "tmux",
+          "url": "https://github.com/tmux/tmux"
+        },
+        {
+          "name": "Tock",
+          "url": "https://github.com/kriuchkov/tock"
+        },
+        {
+          "name": "tododo",
+          "url": "https://github.com/bmarse/tododo"
+        },
+        {
+          "name": "todoman",
+          "url": "https://github.com/pimutils/todoman"
+        },
+        {
+          "name": "Tomatui",
+          "url": "https://github.com/Hiro-Chiba/tomatui"
+        },
+        {
+          "name": "Toney",
+          "url": "https://github.com/SourcewareLab/Toney"
+        },
+        {
+          "name": "topydo",
+          "url": "https://github.com/topydo/topydo"
+        },
+        {
+          "name": "trx",
+          "url": "https://github.com/pie-314/trx"
+        },
+        {
+          "name": "ttm",
+          "url": "https://github.com/vst93/ttm"
+        },
+        {
+          "name": "ttyplot",
+          "url": "https://github.com/tenox7/ttyplot"
+        },
+        {
+          "name": "tui-deck",
+          "url": "https://github.com/mebitek/tui-deck"
+        },
+        {
+          "name": "tui-slides",
+          "url": "https://github.com/Chleba/tui-slides"
+        },
+        {
+          "name": "TUI_ProjectManager",
+          "url": "https://github.com/NicoDblc/TUI_ProjectManager"
+        },
+        {
+          "name": "tuidict",
+          "url": "https://github.com/404Simon/tuidict"
+        },
+        {
+          "name": "tuihub",
+          "url": "https://github.com/ashis0013/tuihub"
+        },
+        {
+          "name": "TUIOS",
+          "url": "https://github.com/Gaurav-Gosain/tuios"
+        },
+        {
+          "name": "tvterm",
+          "url": "https://github.com/magiblot/tvterm"
+        },
+        {
+          "name": "Visidata",
+          "url": "https://github.com/saulpw/visidata"
+        },
+        {
+          "name": "xleak",
+          "url": "https://github.com/bgreenwell/xleak"
+        },
+        {
+          "name": "zeit",
+          "url": "https://github.com/mrusme/zeit"
+        },
+        {
+          "name": "zellij",
+          "url": "https://github.com/zellij-org/zellij"
+        }
+      ]
+    },
+    {
+      "name": "Screensavers",
+      "projects": [
+        {
+          "name": "astroterm",
+          "url": "https://github.com/da-luce/astroterm"
+        },
+        {
+          "name": "cbirds",
+          "url": "https://github.com/clainstone/cbirds"
+        },
+        {
+          "name": "gitlogue",
+          "url": "https://github.com/unhappychoice/gitlogue"
+        },
+        {
+          "name": "neo",
+          "url": "https://github.com/st3w/neo"
+        },
+        {
+          "name": "pond",
+          "url": "https://gitlab.com/alice-lefebvre/pond"
+        },
+        {
+          "name": "rxpipes",
+          "url": "https://github.com/inunix3/rxpipes"
+        },
+        {
+          "name": "weathr",
+          "url": "https://github.com/veirt/weathr"
+        }
+      ]
+    },
+    {
+      "name": "Web",
+      "projects": [
+        {
+          "name": "bombadillo",
+          "url": "https://bombadillo.colorfield.space/"
+        },
+        {
+          "name": "browsh",
+          "url": "https://github.com/browsh-org/browsh"
+        },
+        {
+          "name": "bulletty",
+          "url": "https://github.com/CrociDB/bulletty"
+        },
+        {
+          "name": "carbonyl",
+          "url": "https://github.com/fathyb/carbonyl"
+        },
+        {
+          "name": "castero",
+          "url": "https://github.com/xgi/castero"
+        },
+        {
+          "name": "CatenaVetus",
+          "url": "https://github.com/jimbob88/CatenaVetus"
+        },
+        {
+          "name": "Chawan",
+          "url": "https://chawan.net"
+        },
+        {
+          "name": "cloudflare-speed-cli",
+          "url": "https://github.com/kavehtehrani/cloudflare-speed-cli"
+        },
+        {
+          "name": "console-error-scanner",
+          "url": "https://github.com/michaelblaess/console-error-scanner"
+        },
+        {
+          "name": "eilmeldung",
+          "url": "https://github.com/christo-auer/eilmeldung"
+        },
+        {
+          "name": "elinks",
+          "url": "https://github.com/rkd77/elinks"
+        },
+        {
+          "name": "hackernews-TUI",
+          "url": "https://github.com/aome510/hackernews-TUI"
+        },
+        {
+          "name": "haxor-news",
+          "url": "https://github.com/donnemartin/haxor-news"
+        },
+        {
+          "name": "Lagrange",
+          "url": "https://gmi.skyjake.fi/lagrange"
+        },
+        {
+          "name": "LYNX",
+          "url": "https://lynx.invisible-island.net/"
+        },
+        {
+          "name": "newsboat",
+          "url": "https://github.com/newsboat/newsboat"
+        },
+        {
+          "name": "nyaa",
+          "url": "https://github.com/Beastwick18/nyaa"
+        },
+        {
+          "name": "omaro",
+          "url": "https://github.com/Rolv-Apneseth/omaro"
+        },
+        {
+          "name": "podliner",
+          "url": "https://github.com/timkicker/podliner"
+        },
+        {
+          "name": "rfc_reader",
+          "url": "https://github.com/ozan2003/rfc_reader"
+        },
+        {
+          "name": "rtorrent",
+          "url": "https://github.com/rakshasa/rtorrent"
+        },
+        {
+          "name": "rttt",
+          "url": "https://gitlab.com/BlackEdder/rttt"
+        },
+        {
+          "name": "searxngr",
+          "url": "https://github.com/scross01/searxngr"
+        },
+        {
+          "name": "sitemap-tracker",
+          "url": "https://github.com/michaelblaess/sitemap-tracker"
+        },
+        {
+          "name": "Slumber",
+          "url": "https://github.com/LucasPickering/slumber"
+        },
+        {
+          "name": "stegodon",
+          "url": "https://github.com/deemkeen/stegodon"
+        },
+        {
+          "name": "surge",
+          "url": "https://github.com/SurgeDM/Surge"
+        },
+        {
+          "name": "tblogs",
+          "url": "https://github.com/ezeoleaf/tblogs"
+        },
+        {
+          "name": "textual-web",
+          "url": "https://github.com/Textualize/textual-web"
+        },
+        {
+          "name": "twterm",
+          "url": "https://github.com/ryota-ka/twterm"
+        },
+        {
+          "name": "w3m",
+          "url": "https://github.com/tats/w3m"
+        }
+      ]
+    }
+  ]
+}

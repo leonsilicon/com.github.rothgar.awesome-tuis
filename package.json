@@ -1,0 +1,27 @@
+{
+  "name": "@leonsilicon/com.github.rothgar.awesome-tuis",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Awesome TUIs catalog snapshot from a pinned rothgar/awesome-tuis revision",
+  "exports": {
+    ".": "./+.ts",
+    "./parse": "./parse.ts"
+  },
+  "files": ["+.ts", "parse.ts", "update.ts", "awesome-tuis.json"],
+  "bin": {
+    "_update-awesome-tuis": "./update.ts"
+  },
+  "scripts": {
+    "test": "bun test",
+    "check": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/bun": "1.4.5",
+    "typescript": "7.0.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/leonsilicon/com.github.rothgar.awesome-tuis.git"
+  },
+  "license": "MIT"
+}

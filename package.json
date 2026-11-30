@@ -8,9 +8,6 @@
     "./parse": "./parse.ts"
   },
   "files": ["+.ts", "parse.ts", "update.ts", "awesome-tuis.json"],
-  "bin": {
-    "_update-awesome-tuis": "./update.ts"
-  },
   "scripts": {
     "test": "bun test",
     "check": "tsc --noEmit"
